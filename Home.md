@@ -35,7 +35,7 @@
 # Infra
 - Heroku Guideline
 - AWS Guideline
-- Itame Guideline
+- Itamae Guideline
 
 # Architecture
 - Microservice Guideline
