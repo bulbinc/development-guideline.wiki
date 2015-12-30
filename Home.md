@@ -5,25 +5,37 @@
 ## Git, Commit, Deploy, Code Management
 - [[How to send PullRequest]]
 
-## Ruby
+# Ruby
+- basic guide of ruby
 - [[Annotation]]
 
-## Rails
+# Rails
+- basic guide of rails
 - [[RSpec Testing]]
 - [[Documentation]]
 
-### Api Server
+## Api Server
 - [[How to share API information among developers]]
 
-
-# tba...
-- Ruby code guideline
-  - Write Rspec test(model, request)
-- Style Guideline
+# Web Frontend
+- CSS Style Guideline
 - JavaScript code guideline
+- HTML Style Guide
+
+# iOS
 - iOS Gudieline
   - Swift Guideline
   - Cordova Guideline
+
+# Android
 - Android Guideline
   - Java Guideline
   - Cordova Guideline
+
+# Infra
+- Heroku Guideline
+- AWS Guideline
+- Itame Guideline
+
+# Architecture
+- Microservice Guideline
