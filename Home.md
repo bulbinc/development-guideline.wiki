@@ -10,7 +10,7 @@
 
 ## Rails
 ### Test
-- [RSpec Testing]
+- [[RSpec Testing]]
 
 ### Api Server
 - [[How to share API information among developers]]
