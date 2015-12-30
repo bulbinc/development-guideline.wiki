@@ -9,8 +9,12 @@
 - [[Annotation]]
 
 ## Rails
+### Test
+- [RSpec Testing]
+
 ### Api Server
 - [[How to share API information among developers]]
+
 
 # tba...
 - Ruby code guideline
