@@ -1,1 +1,1 @@
-- [[Editing How to send PullRequest]]
+- [[How to send PullRequest]]
