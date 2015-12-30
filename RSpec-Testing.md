@@ -1,3 +1,25 @@
+# Setting
+
+## config/application.rb
+
+example
+
+```ruby
+config.generators do |g|
+      g.orm :active_record
+      g.helper false
+      g.assets false
+      g.template_engine = :slim
+      g.test_framwork :rspec,
+        fixture: true,
+        view_specs: false,
+        helper_specs: false,
+        controller_specs: true,
+        request_spec: true
+      g.fixture_replacement :factory_girl, dir: 'spec/factories'
+    end
+```
+
 # Flow
 
 ## 1. Unit Testing
