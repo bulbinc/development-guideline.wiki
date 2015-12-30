@@ -5,17 +5,26 @@
 ## Git, Commit, Deploy, Code Management
 - [[How to send PullRequest]]
 
-# Ruby
+# Backend
+## Ruby
 - basic guide of ruby
 - [[Annotation]]
 
-# Rails
+## Rails
 - basic guide of rails
 - [[RSpec Testing]]
 - [[Documentation]]
 
-## Api Server
+### Api Server
 - [[How to share API information among developers]]
+
+## Infra
+- Heroku Guideline
+- AWS Guideline
+- Itamae Guideline
+
+## Architecture
+- Microservice Guideline
 
 # Frontend
 ## Web
@@ -39,11 +48,3 @@
 ## Serverless
 - AWS Lambda
 - Firebase
-
-# Infra
-- Heroku Guideline
-- AWS Guideline
-- Itamae Guideline
-
-# Architecture
-- Microservice Guideline
