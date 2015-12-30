@@ -1,0 +1,1 @@
+http://blog.eiel.info/blog/2013/01/19/rake-note-on-rails/
