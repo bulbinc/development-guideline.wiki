@@ -9,8 +9,8 @@
 - [[Annotation]]
 
 ## Rails
-### Test
 - [[RSpec Testing]]
+- [[Documentation]]
 
 ### Api Server
 - [[How to share API information among developers]]
