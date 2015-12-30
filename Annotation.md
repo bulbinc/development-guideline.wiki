@@ -31,4 +31,12 @@ end
   - 詳細が書かれたリンクやIssue ID
 
 # Check TODO
+
+TODOやFIXMEなどがコードに残っていないかチェックする為のコマンド
+定期的に確認or自動化しましょう
+
+```
+$ rake notes
+```
+
 http://blog.eiel.info/blog/2013/01/19/rake-note-on-rails/
