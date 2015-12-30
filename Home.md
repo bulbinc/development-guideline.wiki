@@ -5,6 +5,9 @@
 ## Git, Commit, Deploy, Code Management
 - [[How to send PullRequest]]
 
+## Rails
+### Api Server
+- [[How to share API information among developers]]
 
 # tba...
 - Ruby code guideline
