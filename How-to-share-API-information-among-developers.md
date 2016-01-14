@@ -119,5 +119,5 @@ $ bundle exec prmd combine schemata/yml/user.yml > schemata/json/user.json
 
 ```
 $ mkdir -p doc/api
-$ bundle exec prmd doc schemata/json/user.json > doc/api_spec/user.md
+$ bundle exec prmd doc schemata/json/user.json > doc/json_schema/user.md
 ```
