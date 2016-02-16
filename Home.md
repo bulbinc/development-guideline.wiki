@@ -1,3 +1,5 @@
+[[todo]]
+
 # Basic
 ## Communication
 - [[How to communicate to Colleague]]
