@@ -5,6 +5,7 @@
 - [[How to communicate to Colleague]]
 
 ## Git, Commit, Deploy, Code Management
+- [[Guideline of development and code management]]
 - [[How to send PullRequest]]
 
 # Backend
