@@ -6,7 +6,6 @@
 
 ## Git, Commit, Deploy, Code Management
 - [[Guideline of development and code management]]
-- [[How to send PullRequest]]
 
 # Backend
 ## Ruby
