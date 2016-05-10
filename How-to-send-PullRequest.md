@@ -7,7 +7,7 @@
 |:----:|:----:|:----:|:----:|
 |master|保存用|リリースの度にreleaseブランチをマージします||
 |develop|開発用ベースブランチ|staging/integration環境に反映されます||
-|feature/{issue_number}_{short_description}|開発ブランチ|このブランチをコミットしてPR出してください。1 issue 1 branchが基本です|feature/1_login|
+|feature/{short_description}|開発ブランチ|このブランチをコミットしてPR出してください。1 issue 1 branchが基本です|feature/login|
 |feature/fix/{issue_number}_{short_description}|PR用のブランチとして使用したりもします。これを使う場合は上のブランチは開発用、本ブランチはPR用となります|feature/fix/1_login|
 |release_v{version}|リリース用調整ブランチ|リリースの為に作業する際に使います。生存期間は相当短いブランチです。releaseしたら、masterにマージします|release_v1.0.0|
 |hotfix_{xxx}|緊急バグフィックス用ブランチ|使ったり使わなかったり|hotfix_2_login_error|
@@ -15,7 +15,8 @@
 **要はちゃんとブランチ切ってカキカキしてプルリクだそうねってことです。**
 
 ## フロー
-1. Issue を作る (コードを書く前に十分に議論、設計をする)
+0. TrelloにIssue を作る。New listに追加。
+1. issueがTodo listに移動したら、コードを書く前に十分に議論、設計をする
 2. Branch を作る
 3. 作業方針を書いて[WIP]でPRを出す
 4. レビュアーをアサインして、作業方針がいいか一応相談する
@@ -30,7 +31,7 @@
 13. デプロイ後の確認
 ※ 問題の大きさが小さい時は適宜省略して運用してます
 
-## 1. Issueを作る
+## 1. コードを書く前に十分に議論、設計をする
 
 - 大きなプロジェクトになる場合、まずはIssueを立て、しっかり方針や、やる内容、設計などを検討すること。
 - 大きな議論はPull Requestよりも最初のIssueの時点でやってしまうほうが良い。コードを書かれると根本の指摘がしにくくなる。また、コードの指摘とそもそもの議論が混じるととわかりにくくなる。
