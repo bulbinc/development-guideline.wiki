@@ -1,4 +1,4 @@
-# Pull Requestを出すまでのフロー
+# 開発の手順・フロー
 
 ## 前提
 - [Github Flow](https://gist.github.com/Gab-km/3705015)と[GIt Flow](http://danielkummer.github.io/git-flow-cheatsheet/index.ja_JP.html)をベースにしています。
