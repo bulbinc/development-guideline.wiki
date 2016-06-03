@@ -9,7 +9,7 @@
 |develop|開発用ベースブランチ|staging/integration環境に反映されます||
 |feature/{short_description}|開発ブランチ|このブランチをコミットしてPR出してください。1 issue 1 branchが基本です|feature/login|
 |feature/fix/{short_description}|PR用のブランチとして使用したりもします。これを使う場合は上のブランチは開発用、本ブランチはPR用となります|feature/fix/login|
-|release_v{version}|リリース用調整ブランチ|リリースの為に作業する際に使います。生存期間は相当短いブランチです。releaseしたら、masterにマージします|release_v1.0.0|
+|release/v{version}|リリース用調整ブランチ|リリースの為に作業する際に使います。生存期間は相当短いブランチです。releaseしたら、masterにマージします|release/v1.0.0|
 |hotfix_{xxx}|緊急バグフィックス用ブランチ|使ったり使わなかったり|hotfix_2_login_error|
 
 **要はちゃんとブランチ切ってカキカキしてプルリクだそうねってことです。**
